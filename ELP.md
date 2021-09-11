@@ -5,7 +5,7 @@
 ![NullRefrenceException](https://i.imgur.com/QvzJ14D.png)
 
 Applies to all Releases.
-Twitch disconnected you because your account was sending too many messages. Increase the cooldown between messages to be able to write while the tool is performing an action.
+Twitch disconnected you because your account was sending too many messages. Increase the cooldown between messages to be able to write while the tool is performing an action. --> See [Cooldown between Messages](https://github.com/SFFan123/MassBanTool/wiki/Cooldown-between-Messages)
 
 
 ***
