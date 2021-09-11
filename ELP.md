@@ -15,3 +15,9 @@ Twitch disconnected you because your account was sending too many messages. Incr
 Applies to all Releases.
 The Dialog asking for "Open File from URL" excepts a valid URL and the app will currently crash if the URL is not valid. Even if you hit abort or the X.
 
+***
+
+### Closing on console closing
+The console is bound to the process if you close it with the x windows will terminate the process and the tool closes, close the console with the button hide console. (the same button that brought the console up)
+
+
