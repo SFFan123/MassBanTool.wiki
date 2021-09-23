@@ -2,7 +2,7 @@ Although the [Rate Limit of Twitch for mods](https://dev.twitch.tv/docs/irc/guid
 
 The default cooldown of 301 ms between messages is border lining to the rate limit of Twitch for mods. If you write messages in chat with the same account and exceed the tiny headroom there twitch will disconnect the clients.
 
-* 301 -> Max Speed, you should not wirte with the same account in any chat.
+* 301 -> Max Speed, you should not write with the same account in any chat.
 * 400-600 -> You can write some message / perform some chat actions in a chat where you have moderation privileges or VIP.
 * 1400-1500 -> You can write some messages in chats where you are a normal user (sub etc. is irrelevant here).
 
