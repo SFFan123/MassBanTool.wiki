@@ -20,7 +20,7 @@ Available Options in the tool:
 * Readfile
 
 ## Mixed
-The list is a mix between a **UserList **and a **ReadFile **and needs to be modified either to a UserList with "Remove Clutter" or converted to a readfile in a Text editor of you choice.
+The list is a mix between a **UserList** and a **ReadFile** and needs to be modified either to a UserList with "Remove Clutter" or converted to a readfile in a Text editor of you choice.
 Available Options in the tool:
 * Remove Clutter
 * ListFilter
