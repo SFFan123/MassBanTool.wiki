@@ -25,7 +25,7 @@ Available Options in the tool:
 * Remove Clutter
 * ListFilter
 
-## Malformed (v.4.5 +)
+## Malformed (v. 0.4.5 +)
 The List has at least one malformed expression in it. If the Log window is open while opening a List it will prompt the line and the content that caused it. 
 Available Options in the tool:
 None
