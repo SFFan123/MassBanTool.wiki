@@ -24,4 +24,9 @@ Applies to all Releases prior to v.0.4.0 beta.
 
 The console is bound to the process if you close it with the x windows will terminate the process and the tool closes, close the console with the button hide console. (the same button that brought the console up)
 
+***
 
+### Can't use buttons / enter a ban reason.
+![Listtype Mixed](https://i.imgur.com/cFC1RcJ.png)
+
+Check the list type (over the Tabpanel) if it shows Mixed the list is either a mix of Readfile and a user list or has at least one malformed entry in it. Next version of the Tool will differentiate between Mixed and Malformed and if the Logwindow is open while importing will print the row and the text that triggered the Listtype. 
