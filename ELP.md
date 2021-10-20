@@ -1,6 +1,6 @@
 ## Error messages
 
-### Null Preference Exception
+### Null Reference Exception
 
 ![NullRefrenceException](https://i.imgur.com/QvzJ14D.png)
 
